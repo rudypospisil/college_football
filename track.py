@@ -267,17 +267,25 @@ def settle_frame(log, games):
     for col in outcome_cols:                 # blank columns load as float NaN; allow text/bools
         if log[col].dtype != object:
             log[col] = log[col].astype(object)
+    def oriented(row, g):
+        """Scores and closing line in the log row's home/away orientation.
+        ESPN sometimes swaps the home/away designation of a neutral-site game after we recorded it."""
+        if row["home_team"] == g["away_team"] and row["away_team"] == g["home_team"]:
+            closing = -float(g["odds_spread"]) if isnum(g["odds_spread"]) else g["odds_spread"]
+            return g["away_score"], g["home_score"], closing
+        return g["home_score"], g["away_score"], g["odds_spread"]
+
     n = 0
     for idx, row in pending.iterrows():
         if row["game_id"] in finished.index:
-            g = finished.loc[row["game_id"]]
-            for col, val in grade(row, g["home_score"], g["away_score"], g["odds_spread"]).items():
+            home_score, away_score, closing = oriented(row, finished.loc[row["game_id"]])
+            for col, val in grade(row, home_score, away_score, closing).items():
                 log.at[idx, col] = val
             n += 1
     # Rows settled before the closing-line columns existed: fill them from the stored line.
     missing = (log["settled"] == True) & log["closing_spread"].isna() & log["game_id"].isin(finished.index)
     for idx, row in log[missing].iterrows():
-        closing = finished.at[row["game_id"], "odds_spread"]
+        _, _, closing = oriented(row, finished.loc[row["game_id"]])
         log.at[idx, "closing_spread"] = float(closing) if isnum(closing) else None
         log.at[idx, "clv"] = closing_line_value(row, closing)
     if n or missing.any():
