@@ -14774,12 +14774,11 @@ game_id,season,season_type,week,date,neutral_site,conference_game,home_id,home_t
 401869533,2026,2,14,2026-12-05T01:00Z,True,False,254,Utah Utes,34,2641,Texas Tech Red Raiders,33,True,Final,,,,,,,,
 401869542,2026,2,14,2026-12-05T01:00Z,False,False,68,Boise State Broncos,28,21,San Diego State Aztecs,17,True,Final,,,,,,,,
 401874049,2026,2,14,2026-12-05T02:00Z,False,False,167,New Mexico Lobos,30,2449,North Dakota State Bison,27,True,Final,,,,,,,,
-401858318,2026,2,14,2026-12-05T17:00Z,True,False,2390,Miami Hurricanes,24,154,Wake Forest Demon Deacons,24,False,In Progress,,,,,,,,
-401869536,2026,2,14,2026-12-05T17:00Z,True,False,2084,Buffalo Bulls,0,2649,Toledo Rockets,7,False,In Progress,,,,,,,,
-401869545,2026,2,14,2026-12-05T21:00Z,True,False,61,Georgia Bulldogs,0,251,Texas Longhorns,0,False,Scheduled,UGA -7.5,-7.5,43.5,,-345.0,275.0,-115.0,-105.0
-401869532,2026,2,14,2026-12-06T01:00Z,False,False,2636,UTSA Roadrunners,0,249,North Texas Mean Green,0,False,Scheduled,UTSA -4.5,-4.5,57.5,,-198.0,164.0,-110.0,-110.0
-401869534,2026,2,14,2026-12-06T01:00Z,True,False,84,Indiana Hoosiers,0,26,UCLA Bruins,0,False,Scheduled,IU -14,-14.0,39.5,,-650.0,470.0,-110.0,-110.0
-401874421,2026,3,1,2026-12-12T17:00Z,True,False,-1,TBD,0,-2,TBD,0,False,Scheduled,,,,,,,,
+401858318,2026,2,14,2026-12-05T17:00Z,True,False,2390,Miami Hurricanes,31,154,Wake Forest Demon Deacons,34,True,Final,,,,,,,,
+401869536,2026,2,14,2026-12-05T17:00Z,True,False,2084,Buffalo Bulls,16,2649,Toledo Rockets,17,True,Final,,,,,,,,
+401869545,2026,2,14,2026-12-05T21:00Z,True,False,61,Georgia Bulldogs,34,251,Texas Longhorns,17,True,Final,,,,,,,,
+401869532,2026,2,14,2026-12-06T01:00Z,False,False,2636,UTSA Roadrunners,39,249,North Texas Mean Green,38,True,Final,,,,,,,,
+401869534,2026,2,14,2026-12-06T01:00Z,True,False,84,Indiana Hoosiers,31,26,UCLA Bruins,21,True,Final,,,,,,,,
 401862844,2026,2,15,2026-12-12T20:00Z,True,True,349,Army Black Knights,0,2426,Navy Midshipmen,0,False,Scheduled,ARMY -1.5,-1.5,38.5,,-115.0,-105.0,-105.0,-115.0
 401874403,2026,3,1,2026-12-15T22:30Z,True,False,-1,TBD,0,-2,TBD,0,False,Scheduled,,,,,,,,
 401874404,2026,3,1,2026-12-16T02:00Z,True,False,-1,TBD,0,-2,TBD,0,False,Scheduled,,,,,,,,
